@@ -18,6 +18,14 @@ Verify Nmap Installation
 
 nmap --version
 
+Check the default TCP ports on localhost
+
+nmap 127.0.0.1
+
+Host discovery on on my VirtualBox NAT subnet
+
+nmap -sn 10.2.0.0/24
+
 Start a Local HTTP Server
 
 python3 -m http.server 8000 --bind 127.0.0.1
@@ -32,7 +40,7 @@ nmap -sV -p 8000 127.0.0.1
 
 4. Findings
 
-The initial localhost scan identified the host as active.
+The initial localhost scan identified the host active, with all 1000 default TCP ports closed at the time of testing.
 
 The subsequent port scan discovered:
 
@@ -59,12 +67,12 @@ These responses were observed during the local testing session.
 
 6. Security Observations
 
-1. Nmap successfully identified an open TCP port.
-2. Service detection identified the HTTP server implementation.
-3. The HTTP server was bound to 127.0.0.1, restricting access to the local machine.
-4. The temporary server was stopped after testing.
+ - Nmap successfully identified an open TCP port.
+ - Service detection identified the HTTP server implementation.
+ - The HTTP server was bound to 127.0.0.1, restricting access to the local machine.
+ - The temporary server was stopped after testing.
 
-5. Conclusion
+7. Conclusion
 
 This exercise demonstrated how Nmap can identify open ports and detect services running on a target system.
 
