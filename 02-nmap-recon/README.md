@@ -64,7 +64,7 @@ These responses were observed during the local testing session.
 3. The HTTP server was bound to 127.0.0.1, restricting access to the local machine.
 4. The temporary server was stopped after testing.
 
-7. Conclusion
+5. Conclusion
 
 This exercise demonstrated how Nmap can identify open ports and detect services running on a target system.
 
